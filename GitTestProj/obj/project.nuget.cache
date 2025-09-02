@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "TIbykXrbdOQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\alecs\\source\\repos\\GitTestProj\\GitTestProj\\GitTestProj.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\alecs\\.nuget\\packages\\fsharp.core\\9.0.300\\fsharp.core.9.0.300.nupkg.sha512"
+  ],
+  "logs": []
+}
